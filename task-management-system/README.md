@@ -283,17 +283,21 @@ At a high level:
 
 ## Screenshots
 
-_Add screenshots of successful CRUD operations and error responses from Postman here._
+Postman screenshots of the live API are stored in [`screenshots/`](screenshots/).
 
-| Create | Get all | Error response |
-| ------ | ------- | -------------- |
-| _img_  | _img_   | _img_          |
+| Create task (`201`) | Get all tasks (`200`) | Get task by id (`200`) |
+| ------------------- | --------------------- | ---------------------- |
+| ![Create task](screenshots/01-create.png) | ![Get all tasks](screenshots/02-get-all.png) | ![Get task by id](screenshots/03-get-by-id.png) |
+
+| Update task (`200`) | Delete task (`200`) | Error response (`400`/`404`) |
+| ------------------- | ------------------- | ---------------------------- |
+| ![Update task](screenshots/04-update.png) | ![Delete task](screenshots/05-delete.png) | ![Error response](screenshots/06-error.png) |
 
 ## AI Usage Note
 
-AI tools were used to assist with [debugging / explaining error-handling and Mongoose patterns]. All code was reviewed, tested and is understood by the author, who can explain each part of the implementation.
+AI tools were used as a learning aid to debug the MongoDB Atlas connection and to explain the centralized error-handling and Mongoose patterns. All code was reviewed, tested, and is understood by the author, who can explain each part of the implementation.
 
 ## Author
 
-- **Name:** _Your name_
+- **Name:** Aradhana M
 - **Course:** Full-Stack Web Development — Milestone 3
